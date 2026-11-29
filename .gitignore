@@ -7,3 +7,4 @@ __pycache__/
 data/raw/
 data/extracted/
 data/paper/
+.DS_Store
