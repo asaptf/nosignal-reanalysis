@@ -1,0 +1,206 @@
+{
+ "sherbrooke_G5_sides": {
+  "A": {
+   "dp": [
+    0.002429633333333292,
+    -0.0008698000000000317
+   ],
+   "dE": [
+    1.2618817999999998,
+    0.03908453333333328
+   ],
+   "r": 0.0009446005620112243,
+   "se_r": 0.0007235479093695294,
+   "tolerance": 0.0014825399999999999,
+   "kappa": 0.0019022304965645635,
+   "informative": false,
+   "consistent": true
+  },
+  "B": {
+   "dp": [
+    0.00019366666666664756,
+    0.0024058000000000135
+   ],
+   "dE": [
+    1.2686390666666667,
+    0.045841800000000044
+   ],
+   "r": -0.0023972373877284166,
+   "se_r": 0.0014218608833479398,
+   "tolerance": 0.0012941066666666667,
+   "kappa": 0.0002208929684473099,
+   "informative": false,
+   "consistent": true
+  }
+ },
+ "closest_cross_pairs": {
+  "brisbane/G1": [
+   {
+    "pair": "A0-B2",
+    "detuning_mhz": 26.77
+   },
+   {
+    "pair": "A2-B2",
+    "detuning_mhz": 30.58
+   },
+   {
+    "pair": "A2-B1",
+    "detuning_mhz": 90.95
+   }
+  ],
+  "brisbane/G2": [
+   {
+    "pair": "A2-B0",
+    "detuning_mhz": 21.91
+   },
+   {
+    "pair": "A2-B2",
+    "detuning_mhz": 96.53
+   },
+   {
+    "pair": "A2-B1",
+    "detuning_mhz": 105.5
+   }
+  ],
+  "brisbane/G3": [
+   {
+    "pair": "A0-B1",
+    "detuning_mhz": 35.7
+   },
+   {
+    "pair": "A2-B2",
+    "detuning_mhz": 74.43
+   },
+   {
+    "pair": "A1-B1",
+    "detuning_mhz": 92.71
+   }
+  ],
+  "brisbane/G4": [
+   {
+    "pair": "A1-B0",
+    "detuning_mhz": 9.15
+   },
+   {
+    "pair": "A1-B2",
+    "detuning_mhz": 14.59
+   },
+   {
+    "pair": "A2-B2",
+    "detuning_mhz": 142.19
+   }
+  ],
+  "brisbane/G5": [
+   {
+    "pair": "A1-B2",
+    "detuning_mhz": 28.66
+   },
+   {
+    "pair": "A0-B1",
+    "detuning_mhz": 47.02
+   },
+   {
+    "pair": "A0-B0",
+    "detuning_mhz": 79.76
+   }
+  ],
+  "brisbane/G6": [
+   {
+    "pair": "A2-B0",
+    "detuning_mhz": 4.13
+   },
+   {
+    "pair": "A1-B1",
+    "detuning_mhz": 14.25
+   },
+   {
+    "pair": "A2-B1",
+    "detuning_mhz": 34.47
+   }
+  ],
+  "sherbrooke/G1": [
+   {
+    "pair": "A2-B2",
+    "detuning_mhz": 10.92
+   },
+   {
+    "pair": "A0-B1",
+    "detuning_mhz": 13.98
+   },
+   {
+    "pair": "A2-B1",
+    "detuning_mhz": 26.71
+   }
+  ],
+  "sherbrooke/G2": [
+   {
+    "pair": "A1-B0",
+    "detuning_mhz": 3.4
+   },
+   {
+    "pair": "A2-B1",
+    "detuning_mhz": 6.34
+   },
+   {
+    "pair": "A2-B2",
+    "detuning_mhz": 26.9
+   }
+  ],
+  "sherbrooke/G3": [
+   {
+    "pair": "A0-B1",
+    "detuning_mhz": 3.68
+   },
+   {
+    "pair": "A1-B0",
+    "detuning_mhz": 17.73
+   },
+   {
+    "pair": "A2-B0",
+    "detuning_mhz": 33.11
+   }
+  ],
+  "sherbrooke/G4": [
+   {
+    "pair": "A2-B0",
+    "detuning_mhz": 12.8
+   },
+   {
+    "pair": "A0-B0",
+    "detuning_mhz": 64.33
+   },
+   {
+    "pair": "A2-B2",
+    "detuning_mhz": 68.52
+   }
+  ],
+  "sherbrooke/G5": [
+   {
+    "pair": "A0-B0",
+    "detuning_mhz": 11.38
+   },
+   {
+    "pair": "A2-B2",
+    "detuning_mhz": 28.64
+   },
+   {
+    "pair": "A0-B2",
+    "detuning_mhz": 46.39
+   }
+  ],
+  "sherbrooke/G6": [
+   {
+    "pair": "A1-B1",
+    "detuning_mhz": 35.77
+   },
+   {
+    "pair": "A0-B2",
+    "detuning_mhz": 36.75
+   },
+   {
+    "pair": "A2-B0",
+    "detuning_mhz": 36.85
+   }
+  ]
+ }
+}

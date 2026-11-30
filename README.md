@@ -29,7 +29,7 @@ Caveats. The model tolerances were wider than the signal for 12 of 31 idle-test 
 | component | where | size | test | outcome |
 |---|---|---|---|---|
 | coherent exchange between A and B | tests a and b, within ~10 MHz of resonance | up to 5×10^-2 | mirror (b), conservation (a) | consistent |
-| correlated readout errors | test a, off resonance | ~10^-3 | direction along correlation changes | consistent |
+| correlated readout errors | test a, off resonance | ~10^-3 | direction along correlation changes | consistent on 2024 data; not confirmed in the blind 2025 test |
 | unknown | test c | up to ~4×10^-3 | – | open |
 
 Neither component bears on no-signalling as a principle. If the coupling acts during the circuit, one qubit really does influence the other through the chip, and no-signalling for spacelike-separated parties says nothing about that. Correlated readout errors only change the recorded marginals.
@@ -56,21 +56,37 @@ G. N. M. Tabia et al., Quantum Sci. Technol. 10, 035056 (2025), [arXiv:2503.1894
 
 The physics itself (crosstalk between qubits of similar frequency, readout crosstalk) is well known in device physics. What is new here is identifying it in these data and testing it through symmetries.
 
-## Blind test, pending
+## Blind test on the 2025 data
 
-The follow-up's data are public ([doi:10.5281/zenodo.15633320](https://doi.org/10.5281/zenodo.15633320), CC BY 4.0). We pre-registered a test on them in commit `ec1731d`, before computing any outcome statistic; see [PREREGISTRATION-2025.md](PREREGISTRATION-2025.md).
+The 2025 data are public at https://doi.org/10.5281/zenodo.15633320 under CC BY 4.0. We pre-registered three predictions for them in commit `ec1731d`, before computing any outcome statistic, and published the pre-registration with release `prereg-2025` at 2026-11-30 07:23 UTC. The text is in [PREREGISTRATION-2025.md](PREREGISTRATION-2025.md).
 
-We test for shifts above 0.01 in all 24 groups; on Eagle we also test whether off-resonant shifts point along the measured correlation differences.
+The analysis was run at commit `b992400` at 07:24 UTC. The output is in `results/obj2025.json`, the log in `results/obj2025.log`, and a longer note in `notes/10-blind-result.md`. We report the outcome as pre-registered.
 
-The rule for the first test (P1): a group fails if some |dP| exceeds 10^-2 by more than three binomial standard errors. That is 96 contrasts, with no multiplicity correction. We expect no failures on Eagle because no Eagle pair in that experiment is closer than 11 MHz to resonance. This argument covers only Eagle. Heron frequencies are not published (the couplers are tunable), so for Heron P1 has no such support.
+**P1: supported.** We predicted that no marginal shift would exceed 10^-2 by more than three binomial standard errors in any of the 24 IBM groups. None does. The largest shift is 7.7×10^-3, in Sherbrooke group 1.
 
-Publishing this repository before running the test is the timestamp.
+**P2: refuted.** We predicted that on Eagle devices the off-resonant shifts would point along the measured correlation differences, as correlated readout errors would produce. Four sides were informative. Two of them, Brisbane groups 2 and 3, follow the readout direction within errors. The two on Sherbrooke do not. In group 1, Alice's side shifts by up to 7.7×10^-3 at 60 standard errors, about 119 MHz from A0-B0 resonance, and in the wrong direction. In group 3, Alice's side misses the predicted direction by 11 standard errors and passed only because its tolerance was wide. Of the pooled signal norm, 96% lies off the predicted direction.
+
+**P3: not testable.** This was the same prediction for Heron devices. Neither Heron device shows any shift above three standard errors. The largest is 2.9.
+
+### What this means
+
+The blind test does not support the readout explanation for the weak, off-resonant component. Either the 2024 readout result does not generalise, or the 2025 circuit adds a different effect. That circuit copies each result onto two more qubits after the setting pulses, which the 2024 circuit did not do.
+
+Sherbrooke group 1 shows a sizeable shift far from A0-B0 resonance. Neither of our mechanisms accounts for it.
+
+The absence of large shifts, and the quiet Heron devices with tunable couplers, are consistent with the exchange picture. They were also expected on other grounds, since the authors had already reported the Heron results, so they add little.
+
+### After the run
+
+After the run we looked for pairs of qubits close in frequency across the two sides, including the friend qubits. In both failing Sherbrooke groups Alice's main qubit is within 3.7 to 14 MHz of Bob's first friend. Groups without signal also contain close pairs, at 3.4 and 4.1 MHz, so we see no clear pattern. This part is exploratory and was not pre-registered.
+
+The readout result from the 2024 data should now be read as "consistent with correlated readout errors on those data, not confirmed out of sample".
 
 ## Repository layout
 
 - `src/nsreanalysis`: loaders, statistics, models, the frozen tests
 - `scripts`: fetch the data, reproduce the paper, run each test
-- `notes/01`–`09`: one note per step, in order
+- `notes/01`–`10`: one note per step, in order
 - `results`: JSON output of each run
 - `tests`: unit tests on synthetic data
 
