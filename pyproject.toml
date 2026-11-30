@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "nsreanalysis"
-version = "0.0.1"
+version = "0.1.0"
 description = "Reanalysis of the published IBM Eagle no-signalling data (Zenodo 13771265)"
 requires-python = ">=3.11"
 license = "MIT"
