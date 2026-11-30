@@ -1,0 +1,88 @@
+cff-version: 1.2.0
+message: "If you use this reanalysis, please cite it as below, and cite the original papers and data it is built on (listed under references)."
+title: "nosignal-reanalysis: a reanalysis of the IBM no-signalling violations with pre-registered symmetry tests"
+type: software
+authors:
+  - family-names: Sapunov
+    given-names: Andrey
+version: 0.1.0
+date-released: 2026-11-30
+license: MIT
+repository-code: "https://github.com/asaptf/nosignal-reanalysis"
+abstract: >-
+  Independent reanalysis of the public data of Rybotycki et al. (Adv. Quantum
+  Technol. 2025) on no-signalling violations on IBM Eagle processors. The large
+  violations near frequency resonance are tested against parameter-free
+  predictions of excitation exchange; a weak off-resonant component is tested
+  against correlated readout errors, including a pre-registered blind test on
+  the authors' 2025 follow-up data.
+keywords:
+  - no-signalling
+  - Bell test
+  - superconducting qubits
+  - crosstalk
+  - pre-registration
+  - reanalysis
+references:
+  - type: article
+    authors:
+      - family-names: Rybotycki
+        given-names: Tomasz
+      - family-names: Białecki
+        given-names: Tomasz
+      - family-names: Batle
+        given-names: Josep
+      - family-names: Bednorz
+        given-names: Adam
+    title: "Violation of No-Signaling on a Public Quantum Computer"
+    journal: "Advanced Quantum Technologies"
+    volume: 8
+    start: "2400661"
+    year: 2025
+    doi: "10.1002/qute.202400661"
+    identifiers:
+      - type: other
+        value: "arXiv:2409.11348"
+  - type: dataset
+    authors:
+      - family-names: Bednorz
+        given-names: Adam
+    title: "Violation of no-signaling on a public quantum computer (dataset)"
+    publisher:
+      name: Zenodo
+    year: 2024
+    doi: "10.5281/zenodo.13771265"
+    license: CC-BY-4.0
+  - type: article
+    authors:
+      - family-names: Bednorz
+        given-names: Adam
+      - family-names: Batle
+        given-names: Josep
+      - family-names: Białecki
+        given-names: Tomasz
+      - family-names: Korbicz
+        given-names: Jarosław K.
+    title: "Closing objectivity loophole in Bell tests on a public quantum computer"
+    journal: "Advanced Quantum Technologies"
+    year: 2026
+    doi: "10.1002/qute.70420"
+    identifiers:
+      - type: other
+        value: "arXiv:2506.08940"
+  - type: dataset
+    authors:
+      - family-names: Bednorz
+        given-names: Adam
+      - family-names: Korbicz
+        given-names: Jarosław
+      - family-names: Batle
+        given-names: Josep
+      - family-names: Białecki
+        given-names: Tomasz
+    title: "Data and scripts for \"Closing objectivity loophole in Bell tests on a public quantum computer\""
+    publisher:
+      name: Zenodo
+    year: 2025
+    doi: "10.5281/zenodo.15633320"
+    license: CC-BY-4.0
