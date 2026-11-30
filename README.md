@@ -110,7 +110,7 @@ The law predicts exchange-like signalling for any two qubits at distance two. In
 
 We froze a test on them in `notes/13` (commit 1791983): 9 primary pairs where the law predicts a detectable signal (14.9 to 69.5 MHz, expected 3.4 to 15 standard errors), 7 far-off-resonance controls where it predicts none, and the mirror relations. The decision rules are in the note.
 
-The candidate list used only topology, calibration and trial counts. The test will run no earlier than three days after the release `prereg-crosspair`, also archived on Zenodo with a DOI. We will report the outcome whatever it is.
+The candidate list used only topology, calibration and trial counts. The test will run no earlier than three days after the release `prereg-crosspair`, also archived on Zenodo as [doi:10.5281/zenodo.24679049](https://doi.org/10.5281/zenodo.24679049) (created 2026-11-30 09:29:14 UTC). We will report the outcome whatever it is.
 
 ## Repository layout
 
