@@ -112,11 +112,13 @@ We froze a test on them in `notes/13` (commit 1791983): 9 primary pairs where th
 
 The candidate list used only topology, calibration and trial counts. The test will run no earlier than three days after the release `prereg-crosspair`, also archived on Zenodo as [doi:10.5281/zenodo.24679049](https://doi.org/10.5281/zenodo.24679049) (created 2026-11-30 09:29:14 UTC). We will report the outcome whatever it is.
 
+On 2026-11-30, before the run, we registered an addendum (notes/14): the amplitude law holds within pairs only up to about 22 MHz, so the frozen amplitude rule, which extrapolates it, is likely to fail for six of the nine pairs for a reason already visible within pairs. The frozen rules stay primary; two secondary rules read the three pairs inside the law's range and the six beyond it separately.
+
 ## Repository layout
 
 - `src/nsreanalysis`: loaders, statistics, models, the frozen tests
 - `scripts`: fetch the data, reproduce the paper, run each test
-- `notes/01`–`13`: one note per step, in order
+- `notes/01`–`14`: one note per step, in order
 - `results`: JSON output of each run
 - `tests`: unit tests on synthetic data
 
