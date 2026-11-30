@@ -44,3 +44,13 @@ anharmonicity, T1, T2, readout errors and length, gate errors and times.
 * The snapshot dates do not coincide with the runs. Where |Δf| is below
   1 MHz, a drift of tens of kHz changes the predicted amplitude materially.
 * Readout length 1244–1400 ns depending on device.
+
+## Correction (2026-11-30, after an external review)
+
+Item 1 above draws the wrong conclusion from the misalignment. The data
+(results/reproduction.json, kyoto/c) give: 116-120 dP0* = −36.8·10⁻⁴,
+42-59 max |dP| = 24.5·10⁻⁴, 84-103 dP*0 = 35.7·10⁻⁴. So the largest Kyoto
+test-c entry belongs to **116-120**, and in the paper it is printed under
+68-85; the values printed under 116-120 are those of 42-59. The shift
+itself, the missing 97-113 values and the f_A−B column following the labels
+are as stated.

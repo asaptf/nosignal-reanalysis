@@ -41,3 +41,10 @@ intend; the other is a classical artefact of the readout chain.
 
 Not blind (disclosure in notes/06). Eight sides from two devices. The test-c
 mechanism is not identified.
+
+## Correction (2026-11-30, after an external review)
+
+In the table, the test-c size should read 10⁻³ to about 4·10⁻³ (largest
+|δP| = 3.8·10⁻³); 7·10⁻³ was the largest |K|. F = 0.054 is the fraction of
+the pooled signal *norm* off the predicted direction. The test-c check is an
+amplitude bound (coefficients up to 0.05), not a direction test.

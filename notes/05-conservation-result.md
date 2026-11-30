@@ -57,3 +57,10 @@ Two components:
 * 19 of 34 test-a pairs had a tolerance wider than their signal; the
   decision rests on the near-resonant pairs and the slope.
 * Amplitudes are not tested (no J in the calibration data).
+
+## Correction (2026-11-30, after an external review)
+
+In "Overall picture", the size of the second component should read
+10⁻³ to about 4·10⁻³ (largest test-c |δP| = 3.8·10⁻³). The 7·10⁻³ figure is
+the largest |K| in test c (Kiev 18-39), a four-term contrast, not a single
+marginal shift.
