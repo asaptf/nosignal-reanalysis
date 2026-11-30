@@ -88,7 +88,7 @@ The registration considered only the A0-B0 detuning and only the A0 and B0 bits.
 
 A post-hoc analysis of all six bits shows why the registered statistic was the wrong instrument for this circuit. In Sherbrooke group 1 the same shift appears on A0 and on both of its copies, and in Brisbane group 2 mostly so. These effects arose before the copy gates, so they are not readout errors of the main qubit.
 
-Taking each main bit minus the mean of its two copies removes them. What remains in Brisbane group 3 and Sherbrooke groups 2 and 6 is a component along the correlation differences on both sides, of 3.9 to 8.4×10^-4 at 7 to 21 standard errors, with nothing significant perpendicular to it. That is the class-R signature, appearing after the copy. Sherbrooke group 3, where the copies themselves behave anomalously, is excluded from this statement.
+Taking each main bit minus the mean of its two copies removes them. What remains in Brisbane group 3 and Sherbrooke groups 2 and 6 is a component along the correlation differences on both sides, of 3.9 to 8.4×10^-4 at 7 to 24 standard errors, with nothing significant perpendicular to it. That is the class-R signature, appearing after the copy. Sherbrooke group 3, where the copies themselves behave anomalously, is excluded from this statement.
 
 **P3: not testable.** This was the same prediction for Heron devices. Neither Heron device shows anything above 5 standard errors, in either statistic.
 
