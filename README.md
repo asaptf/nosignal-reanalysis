@@ -142,6 +142,9 @@ python -I scripts/explore_conservation.py
 python -I scripts/fetch_data_2025.py data
 python -I scripts/run_obj2025.py data
 python -I scripts/explore_obj2025.py data
+python -I scripts/explore_amplitude.py
+python -I scripts/make_figures.py data    # needs the "figures" extra
+python -I scripts/paper_numbers.py data   # every number the paper quotes
 ```
 
 The table parser depends on the text layout of arXiv:2409.11348v2, which is not checksum-verified.

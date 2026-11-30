@@ -1,0 +1,287 @@
+{
+ "repro_max_dev_vs_summaries": 4.440892098500626e-16,
+ "own_setting_fixed_remote_pairs_gt3SE": "51/51",
+ "own_setting_fixed_remote_max": [
+  0.037072233333333315,
+  "kyoto/21-22-23:B"
+ ],
+ "own_setting_P00_minus_P11_pairs_gt3SE": "44/51",
+ "own_setting_P00_minus_P11_max": [
+  0.03705006666666666,
+  "kyoto/21-22-23:B"
+ ],
+ "selection_b_before_after_readout_cut": "33/31",
+ "selection_a_before_after_readout_cut": "37/34",
+ "sherbrooke117_corrected_bell_idle_max_1e4": [
+  517.6,
+  313.0
+ ],
+ "mirror_slope": 0.9537258638112777,
+ "mirror_slope_jackknife_2se": [
+  0.852,
+  1.055
+ ],
+ "mirror_r": 0.9814975854154333,
+ "mirror_slope_leave_device_out_range": [
+  0.902,
+  1.0
+ ],
+ "mirror_pairs_resid_gt3_gt5": [
+  16,
+  10
+ ],
+ "mirror_consistent_frozen": "28/31",
+ "mirror_consistent_J2MHz": "24/31",
+ "mirror_consistent_no_abs": "22/31",
+ "mirror_consistent_none": "15/31",
+ "mirror_toothless": 12,
+ "mirror_plane_pairs_ge95": "21/31",
+ "mirror_plane_median_outside": 0.008112229405572213,
+ "mirror_pooled_inside": 0.990400596318263,
+ "mirror_top6_residuals_1e4": [
+  [
+   "kyoto/34-43-44",
+   9.4,
+   -61.8
+  ],
+  [
+   "kyoto/101-102-103",
+   -7.6,
+   -53.3
+  ],
+  [
+   "kyoto/55-68-67",
+   -5.3,
+   -41.4
+  ],
+  [
+   "kyoto/74-89-88",
+   -36.9,
+   -22.4
+  ],
+  [
+   "brisbane/67-68-69",
+   6.6,
+   31.2
+  ],
+  [
+   "brisbane/122-123-124",
+   7.8,
+   30.9
+  ]
+ ],
+ "K_frozen_slope": 0.9896050503193121,
+ "K_frozen_slope_jackknife_2se": [
+  0.979,
+  1.0
+ ],
+ "K_slope_leave_device_out_range": [
+  0.987,
+  0.992
+ ],
+ "fig2_slope": 0.9729242944536062,
+ "K_pooled_inside": 0.9991267566451676,
+ "K_gt3SE_frozen_cov": [
+  9,
+  11
+ ],
+ "L_gt3SE_frozen_cov": [
+  27,
+  28
+ ],
+ "L_gt3SE_near12MHz": "17/21",
+ "KL_plane_ge95_cut12": "17/21 median_out 0.0150",
+ "KL_plane_ge95_cut25": "18/27 median_out 0.0211",
+ "KL_plane_ge95_cut999": "18/34 median_out 0.0432",
+ "amp_idle_informative": [
+  -1.0206332633766568,
+  0.09335288788127546
+ ],
+ "amp_idle_below25_all": [
+  37,
+  [
+   -1.1640241511348894,
+   0.11454878064135081
+  ]
+ ],
+ "amp_idle_below25_readout_ok": [
+  35,
+  [
+   -1.1575730613276891,
+   0.12290879446501567
+  ]
+ ],
+ "amp_bell_informative_below25": [
+  -1.019297146955384,
+  0.14334126006798673
+ ],
+ "amp_bell_below25_all": [
+  37,
+  [
+   -1.3160321716325185,
+   0.1661162769372904
+  ]
+ ],
+ "amp_bell_below25_readout_ok": [
+  35,
+  [
+   -1.3268595214014982,
+   0.17471701161800765
+  ]
+ ],
+ "amp_idle_Rdelta_khz_median_iqr": [
+  28.0,
+  19.9,
+  43.2
+ ],
+ "amp_idle_below10_spearman": [
+  21,
+  -0.72,
+  0.0002277337244462251
+ ],
+ "amp_idle_slope_below10": [
+  -0.8021751687207398,
+  0.13293688458329309
+ ],
+ "amp_idle_beyond22": [
+  [
+   "brisbane/95-96-97",
+   22.7,
+   5.7,
+   12.3
+  ],
+  [
+   "brisbane/11-12-13",
+   33.5,
+   2.0,
+   8.4
+  ],
+  [
+   "sherbrooke/28-29-30",
+   51.1,
+   0.3,
+   5.5
+  ],
+  [
+   "brisbane/1-2-3",
+   60.4,
+   1.0,
+   4.6
+  ],
+  [
+   "brisbane/79-80-81",
+   67.3,
+   2.1,
+   4.2
+  ],
+  [
+   "brisbane/44-45-46",
+   96.0,
+   1.6,
+   2.9
+  ],
+  [
+   "sherbrooke/60-61-62",
+   98.9,
+   0.6,
+   2.8
+  ],
+  [
+   "sherbrooke/4-5-6",
+   111.7,
+   0.7,
+   2.5
+  ]
+ ],
+ "max_detuning_informative_idle": 20.84,
+ "ratio_bell_idle_n_median_iqr": [
+  25,
+  0.78,
+  0.6,
+  0.91
+ ],
+ "ratio_bell_idle_lowest3": [
+  [
+   "kyoto/29-30-31",
+   0.14
+  ],
+  [
+   "kyiv/9-8-16",
+   0.24
+  ],
+  [
+   "kyiv/38-39-40",
+   0.28
+  ]
+ ],
+ "leak_bound_closest5": [
+  [
+   0.429,
+   "sherbrooke/117-118-119",
+   2.531,
+   0.63,
+   0.82,
+   1.55
+  ],
+  [
+   0.772,
+   "kyoto/55-68-67",
+   2.252,
+   0.86,
+   0.6,
+   1.22
+  ],
+  [
+   1.846,
+   "kyiv/11-12-13",
+   2.358,
+   0.78,
+   0.89,
+   1.12
+  ],
+  [
+   2.632,
+   "kyiv/24-25-26",
+   2.39,
+   0.76,
+   0.9,
+   1.56
+  ],
+  [
+   2.793,
+   "sherbrooke/102-103-104",
+   2.546,
+   0.62,
+   0.66,
+   1.57
+  ]
+ ],
+ "leak_bound_pairs_exceeding": "12/22 (both sides above |r|max)",
+ "bits_2025_above_1e-2": [
+  [
+   "sherbrooke/G3",
+   "B1",
+   -0.02714
+  ]
+ ],
+ "sherbrooke2025_G3_A0_to_B1_path": [
+  41,
+  53,
+  60,
+  59
+ ],
+ "kyoto_80_91_90_is_chain": [
+  false,
+  false
+ ],
+ "kyoto_80_79_91_is_chain": [
+  true,
+  true
+ ],
+ "eagle_G4_B2_freq_86_88_brisbane_sherbrooke": [
+  4898.8,
+  5099.4,
+  4889.9,
+  4689.6
+ ]
+}
