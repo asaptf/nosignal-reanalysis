@@ -16,7 +16,6 @@ import hashlib
 import json
 import subprocess
 import sys
-import urllib.request
 import zipfile
 from pathlib import Path
 
@@ -25,8 +24,10 @@ PAPER = "https://arxiv.org/pdf/2409.11348v2"
 
 
 def get(url: str) -> bytes:
-    with urllib.request.urlopen(url, timeout=300) as r:
-        return r.read()
+    # curl, not urllib: python.org builds on macOS ship without the system CA store
+    return subprocess.run(
+        ["curl", "-sSfL", "--max-time", "300", url], check=True, capture_output=True
+    ).stdout
 
 
 def main(data_dir: Path) -> int:
