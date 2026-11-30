@@ -58,7 +58,7 @@ Only the 2025 test was frozen with an external timestamp. Even there, the author
 
 Errors come from the job-to-job spread, floored at the binomial error. Two checks use binomial errors only: P1 of the 2025 test below, and the readout check on test c. The binomial floors in the 2024 tests ignored the covariance between Alice's and Bob's outcomes; the effect on the conservation test is given above.
 
-Amplitudes are not tested, because the published calibration snapshots contain no qubit-qubit coupling strengths.
+The calibration snapshots contain no qubit-qubit coupling strengths, so amplitudes are tested only through the empirical 1/Δ law described below.
 
 ## Prior work
 
@@ -102,11 +102,21 @@ All six-bit results are post hoc, and they were found partly by an external revi
 
 The quiet Heron devices with tunable couplers are consistent with the exchange picture. They were also expected on other grounds, since the authors had already reported the Heron results, so they add little.
 
+## Second blind test: cross-pair signalling (pending)
+
+After the external review we fitted the exchange-like signal against qubit detuning. It falls as |f_A − f_B|^(−1.02 ± 0.09) in the idle test (31 pairs) and ^(−1.02 ± 0.14) in the Bell test (27 pairs), with R·|Δ| around 28 kHz (interquartile range 20–43 kHz). A Gaussian fall-off, as a drive leak inside the pulse band would give, fits worse. This is post hoc; see `notes/12`.
+
+The law predicts exchange-like signalling for any two qubits at distance two. In the 2024 idle runs all pairs ran at once with independent settings, so qubits of different pairs form extra pairs. As far as we know, nobody has computed their cross-signalling.
+
+We froze a test on them in `notes/13` (commit 1791983): 9 primary pairs where the law predicts a detectable signal (14.9 to 69.5 MHz, expected 3.4 to 15 standard errors), 7 far-off-resonance controls where it predicts none, and the mirror relations. The decision rules are in the note.
+
+The candidate list used only topology, calibration and trial counts. The test will run no earlier than three days after the release `prereg-crosspair`, also archived on Zenodo with a DOI. We will report the outcome whatever it is.
+
 ## Repository layout
 
 - `src/nsreanalysis`: loaders, statistics, models, the frozen tests
 - `scripts`: fetch the data, reproduce the paper, run each test
-- `notes/01`–`11`: one note per step, in order
+- `notes/01`–`13`: one note per step, in order
 - `results`: JSON output of each run
 - `tests`: unit tests on synthetic data
 
