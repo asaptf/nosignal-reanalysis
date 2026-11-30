@@ -1,0 +1,678 @@
+{
+ "b_informative": {
+  "label": "test b, informative pairs",
+  "power_law": {
+   "slope": -1.0206332633766568,
+   "slope_se": 0.09335288788127546,
+   "intercept": -1.527487370701626,
+   "r": -0.8970818144650546,
+   "rms_resid": 0.19673766270904808,
+   "n": 31
+  },
+  "slope_minus_one": {
+   "slope": -1.0,
+   "rms_resid": 0.19690329959660885
+  },
+  "gaussian": {
+   "sigma_mhz": 9.163461784226833,
+   "rms_resid": 0.26836901670027125
+  },
+  "R_times_delta_khz": {
+   "median": 28.029018041680477,
+   "q25": 19.8943245595362,
+   "q75": 43.150200998292036,
+   "min": 13.508683277787384,
+   "max": 60.25500661460686
+  },
+  "binned_R_times_delta_khz": {
+   "0-1 MHz": {
+    "n": 2,
+    "median": 17.420390161002196
+   },
+   "1-3 MHz": {
+    "n": 3,
+    "median": 46.194674546059304
+   },
+   "3-10 MHz": {
+    "n": 16,
+    "median": 31.903442830701106
+   },
+   "10-25 MHz": {
+    "n": 10,
+    "median": 21.58649218144977
+   },
+   "25-inf MHz": {
+    "n": 0,
+    "median": null
+   }
+  }
+ },
+ "b_all_below_25mhz": {
+  "label": "test b, all pairs below 25 MHz",
+  "power_law": {
+   "slope": -1.1640241511348894,
+   "slope_se": 0.11454878064135081,
+   "intercept": -1.4754904531940467,
+   "r": -0.8642097591612351,
+   "rms_resid": 0.2688904404431363,
+   "n": 37
+  },
+  "slope_minus_one": {
+   "slope": -1.0,
+   "rms_resid": 0.2766544638101245
+  },
+  "gaussian": {
+   "sigma_mhz": 8.866256249785796,
+   "rms_resid": 0.3370389410741675
+  },
+  "R_times_delta_khz": {
+   "median": 24.86441557911746,
+   "q25": 17.88753272095796,
+   "q75": 39.88597577740589,
+   "min": 3.6800840837128157,
+   "max": 60.25500661460686
+  },
+  "binned_R_times_delta_khz": {
+   "0-1 MHz": {
+    "n": 2,
+    "median": 17.420390161002196
+   },
+   "1-3 MHz": {
+    "n": 4,
+    "median": 39.80002602066435
+   },
+   "3-10 MHz": {
+    "n": 17,
+    "median": 31.8911616805983
+   },
+   "10-25 MHz": {
+    "n": 14,
+    "median": 20.265462195713123
+   },
+   "25-inf MHz": {
+    "n": 0,
+    "median": null
+   }
+  }
+ },
+ "b_jeff_vs_mediator": {
+  "slope": -0.3341344548753161,
+  "slope_se": 0.15801939844622656,
+  "intercept": -0.8820546220945158,
+  "r": -0.36548989534184634,
+  "rms_resid": 0.183280605332874,
+  "n": 31
+ },
+ "a_informative_below_25mhz": {
+  "label": "test a, informative pairs below 25 MHz",
+  "power_law": {
+   "slope": -1.019297146955384,
+   "slope_se": 0.14334126006798673,
+   "intercept": -1.6478296002971369,
+   "r": -0.8180242518252068,
+   "rms_resid": 0.27907940849639457,
+   "n": 27
+  },
+  "slope_minus_one": {
+   "slope": -1.0,
+   "rms_resid": 0.27918054847880924
+  },
+  "gaussian": {
+   "sigma_mhz": 8.477653761873048,
+   "rms_resid": 0.3346280477491371
+  },
+  "R_times_delta_khz": {
+   "median": 22.632499738328296,
+   "q25": 12.977458737235832,
+   "q75": 37.85575805335243,
+   "min": 4.611822243323716,
+   "max": 50.96122631210635
+  },
+  "binned_R_times_delta_khz": {
+   "0-1 MHz": {
+    "n": 2,
+    "median": 13.798972307913031
+   },
+   "1-3 MHz": {
+    "n": 3,
+    "median": 39.875024373295545
+   },
+   "3-10 MHz": {
+    "n": 15,
+    "median": 28.331909190308775
+   },
+   "10-25 MHz": {
+    "n": 7,
+    "median": 12.828189821296242
+   },
+   "25-inf MHz": {
+    "n": 0,
+    "median": null
+   }
+  }
+ },
+ "rows_b": [
+  {
+   "pair": "kyoto/55-68-67",
+   "f_ab_mhz": 0.772,
+   "R": 0.02317037917222534,
+   "informative": true,
+   "mediator_detuning_mhz": 101.69423945323251
+  },
+  {
+   "pair": "kyoto/34-43-44",
+   "f_ab_mhz": -4.247,
+   "R": 0.009391564816907437,
+   "informative": true,
+   "mediator_detuning_mhz": 182.27297760466445
+  },
+  {
+   "pair": "kyoto/29-30-31",
+   "f_ab_mhz": -5.475,
+   "R": 0.00963045408984414,
+   "informative": true,
+   "mediator_detuning_mhz": 79.18946941745253
+  },
+  {
+   "pair": "kyoto/101-102-103",
+   "f_ab_mhz": 6.773,
+   "R": 0.008690936366126195,
+   "informative": true,
+   "mediator_detuning_mhz": 51.80596454191982
+  },
+  {
+   "pair": "kyoto/7-8-9",
+   "f_ab_mhz": 8.208,
+   "R": 0.0005393557938696475,
+   "informative": false,
+   "mediator_detuning_mhz": 225.36113048539937
+  },
+  {
+   "pair": "kyoto/74-89-88",
+   "f_ab_mhz": -9.349,
+   "R": 0.001684851129264642,
+   "informative": true,
+   "mediator_detuning_mhz": 163.2089050198383
+  },
+  {
+   "pair": "kyoto/94-95-96",
+   "f_ab_mhz": 14.605,
+   "R": 0.0014072398195706791,
+   "informative": true,
+   "mediator_detuning_mhz": 223.91837755565575
+  },
+  {
+   "pair": "kyoto/25-26-27",
+   "f_ab_mhz": 15.031,
+   "R": 0.001483493017134727,
+   "informative": true,
+   "mediator_detuning_mhz": 88.58746959939799
+  },
+  {
+   "pair": "kyoto/63-62-72",
+   "f_ab_mhz": 17.317,
+   "R": 0.0005623907053699235,
+   "informative": false,
+   "mediator_detuning_mhz": 127.74621642081456
+  },
+  {
+   "pair": "kyoto/38-39-40",
+   "f_ab_mhz": -17.429,
+   "R": 0.00021114717331532597,
+   "informative": false,
+   "mediator_detuning_mhz": 110.89813413303455
+  },
+  {
+   "pair": "kyoto/58-59-60",
+   "f_ab_mhz": -20.353,
+   "R": 0.0017668227576219306,
+   "informative": true,
+   "mediator_detuning_mhz": 91.0353826371529
+  },
+  {
+   "pair": "kyoto/21-22-23",
+   "f_ab_mhz": 20.84,
+   "R": 0.0006733899363807981,
+   "informative": true,
+   "mediator_detuning_mhz": 74.54474741461581
+  },
+  {
+   "pair": "brisbane/1-2-3",
+   "f_ab_mhz": -60.415,
+   "R": 0.00010322368384214191,
+   "informative": false,
+   "mediator_detuning_mhz": 205.47626039217084
+  },
+  {
+   "pair": "brisbane/7-8-9",
+   "f_ab_mhz": -19.718,
+   "R": 0.0014214939670189916,
+   "informative": true,
+   "mediator_detuning_mhz": 65.16082165267017
+  },
+  {
+   "pair": "brisbane/11-12-13",
+   "f_ab_mhz": -33.494,
+   "R": 0.00019869579107494308,
+   "informative": false,
+   "mediator_detuning_mhz": 35.996241755806295
+  },
+  {
+   "pair": "brisbane/39-40-41",
+   "f_ab_mhz": -18.216,
+   "R": 0.0012028283427970808,
+   "informative": true,
+   "mediator_detuning_mhz": 49.120891242880134
+  },
+  {
+   "pair": "brisbane/44-45-46",
+   "f_ab_mhz": 96.031,
+   "R": 0.00016102071656196607,
+   "informative": false,
+   "mediator_detuning_mhz": 50.18979157656213
+  },
+  {
+   "pair": "brisbane/67-68-69",
+   "f_ab_mhz": -3.739,
+   "R": 0.0056268185819283835,
+   "informative": true,
+   "mediator_detuning_mhz": 370.18986896787374
+  },
+  {
+   "pair": "brisbane/79-80-81",
+   "f_ab_mhz": -67.288,
+   "R": 0.00021352827685194742,
+   "informative": false,
+   "mediator_detuning_mhz": 101.01447378269495
+  },
+  {
+   "pair": "brisbane/83-84-85",
+   "f_ab_mhz": -314.091,
+   "R": 5.5881985502498654e-05,
+   "informative": false,
+   "mediator_detuning_mhz": 110.98260703551205
+  },
+  {
+   "pair": "brisbane/95-96-97",
+   "f_ab_mhz": 22.726,
+   "R": 0.0005705108360690865,
+   "informative": false,
+   "mediator_detuning_mhz": 68.24251602477216
+  },
+  {
+   "pair": "brisbane/106-107-108",
+   "f_ab_mhz": -178.039,
+   "R": 0.00021373353823535775,
+   "informative": false,
+   "mediator_detuning_mhz": 37.83790916376984
+  },
+  {
+   "pair": "brisbane/113-114-115",
+   "f_ab_mhz": 3.985,
+   "R": 0.00731001426074644,
+   "informative": true,
+   "mediator_detuning_mhz": 205.55190354007482
+  },
+  {
+   "pair": "brisbane/122-123-124",
+   "f_ab_mhz": -11.591,
+   "R": 0.004211822350058493,
+   "informative": true,
+   "mediator_detuning_mhz": 85.16946904078395
+  },
+  {
+   "pair": "sherbrooke/4-5-6",
+   "f_ab_mhz": -111.68,
+   "R": 7.30870824825564e-05,
+   "informative": false,
+   "mediator_detuning_mhz": 48.71682959390455
+  },
+  {
+   "pair": "sherbrooke/11-12-13",
+   "f_ab_mhz": 186.335,
+   "R": 0.00021810197898443514,
+   "informative": false,
+   "mediator_detuning_mhz": 68.95996054514853
+  },
+  {
+   "pair": "sherbrooke/21-22-23",
+   "f_ab_mhz": 15.791,
+   "R": 0.0012651628666073382,
+   "informative": false,
+   "mediator_detuning_mhz": 89.60860849886285
+  },
+  {
+   "pair": "sherbrooke/28-29-30",
+   "f_ab_mhz": 51.085,
+   "R": 2.7556219672217836e-05,
+   "informative": false,
+   "mediator_detuning_mhz": 47.74714350068916
+  },
+  {
+   "pair": "sherbrooke/37-38-39",
+   "f_ab_mhz": 19.625,
+   "R": 0.0010834274277965819,
+   "informative": true,
+   "mediator_detuning_mhz": 88.37949614910667
+  },
+  {
+   "pair": "sherbrooke/43-44-45",
+   "f_ab_mhz": -7.706,
+   "R": 0.007819232625824924,
+   "informative": true,
+   "mediator_detuning_mhz": 105.254865945848
+  },
+  {
+   "pair": "sherbrooke/47-48-49",
+   "f_ab_mhz": -15.683,
+   "R": 0.0011624369780537456,
+   "informative": true,
+   "mediator_detuning_mhz": 87.86831822022305
+  },
+  {
+   "pair": "sherbrooke/60-61-62",
+   "f_ab_mhz": -98.926,
+   "R": 6.418462936179846e-05,
+   "informative": false,
+   "mediator_detuning_mhz": 130.24621890011076
+  },
+  {
+   "pair": "sherbrooke/80-81-82",
+   "f_ab_mhz": 227.686,
+   "R": 0.00017541886817188274,
+   "informative": false,
+   "mediator_detuning_mhz": 81.36664339640902
+  },
+  {
+   "pair": "sherbrooke/94-95-96",
+   "f_ab_mhz": -132.965,
+   "R": 0.0002066838160052253,
+   "informative": false,
+   "mediator_detuning_mhz": 50.35835515990584
+  },
+  {
+   "pair": "sherbrooke/102-103-104",
+   "f_ab_mhz": 2.793,
+   "R": 0.016539446668836125,
+   "informative": true,
+   "mediator_detuning_mhz": 89.20261591832241
+  },
+  {
+   "pair": "sherbrooke/117-118-119",
+   "f_ab_mhz": 0.429,
+   "R": 0.03951805967609892,
+   "informative": true,
+   "mediator_detuning_mhz": 55.13064302699513
+  },
+  {
+   "pair": "sherbrooke/123-124-125",
+   "f_ab_mhz": -156.712,
+   "R": 0.00012735252042627988,
+   "informative": false,
+   "mediator_detuning_mhz": 60.67419949516079
+  },
+  {
+   "pair": "kyiv/11-12-13",
+   "f_ab_mhz": -1.846,
+   "R": 0.013469347550984539,
+   "informative": true,
+   "mediator_detuning_mhz": 107.19927376859596
+  },
+  {
+   "pair": "kyiv/80-81-82",
+   "f_ab_mhz": -1.838,
+   "R": 0.01817485173844907,
+   "informative": false,
+   "mediator_detuning_mhz": 101.81459056891708
+  },
+  {
+   "pair": "kyiv/24-25-26",
+   "f_ab_mhz": -2.632,
+   "R": 0.021335222351268213,
+   "informative": true,
+   "mediator_detuning_mhz": 53.38008710836675
+  },
+  {
+   "pair": "kyiv/31-32-36",
+   "f_ab_mhz": 4.991,
+   "R": 0.0050184619266872765,
+   "informative": true,
+   "mediator_detuning_mhz": 108.7329785528791
+  },
+  {
+   "pair": "kyiv/92-102-101",
+   "f_ab_mhz": 5.2,
+   "R": 0.006132915707807365,
+   "informative": true,
+   "mediator_detuning_mhz": 119.9925201524884
+  },
+  {
+   "pair": "kyiv/9-8-16",
+   "f_ab_mhz": 5.772,
+   "R": 0.0033326250093975445,
+   "informative": true,
+   "mediator_detuning_mhz": 111.40211529518365
+  },
+  {
+   "pair": "kyiv/38-39-40",
+   "f_ab_mhz": -5.812,
+   "R": 0.008109511558103967,
+   "informative": true,
+   "mediator_detuning_mhz": 40.01539814946318
+  },
+  {
+   "pair": "kyiv/77-78-79",
+   "f_ab_mhz": 5.942,
+   "R": 0.00537120901730123,
+   "informative": true,
+   "mediator_detuning_mhz": 87.26852181839422
+  },
+  {
+   "pair": "kyiv/54-64-63",
+   "f_ab_mhz": -6.144,
+   "R": 0.00873601848000857,
+   "informative": true,
+   "mediator_detuning_mhz": 38.1913018613177
+  },
+  {
+   "pair": "kyiv/123-124-125",
+   "f_ab_mhz": -6.535,
+   "R": 0.004705434170191325,
+   "informative": true,
+   "mediator_detuning_mhz": 95.70712701402226
+  },
+  {
+   "pair": "kyiv/84-85-86",
+   "f_ab_mhz": -6.78,
+   "R": 0.0019924311619155433,
+   "informative": true,
+   "mediator_detuning_mhz": 162.68509023014394
+  },
+  {
+   "pair": "kyiv/119-120-121",
+   "f_ab_mhz": -9.604,
+   "R": 0.004175939967776423,
+   "informative": true,
+   "mediator_detuning_mhz": 110.08453392522188
+  },
+  {
+   "pair": "kyiv/15-22-21",
+   "f_ab_mhz": 10.789,
+   "R": 0.0015964056099686175,
+   "informative": true,
+   "mediator_detuning_mhz": 102.2330090432688
+  }
+ ],
+ "rows_a": [
+  {
+   "pair": "kyoto/55-68-67",
+   "f_ab_mhz": 0.772,
+   "R": 0.01656737645575227
+  },
+  {
+   "pair": "kyoto/34-43-44",
+   "f_ab_mhz": -4.247,
+   "R": 0.007973777064665283
+  },
+  {
+   "pair": "kyoto/29-30-31",
+   "f_ab_mhz": -5.475,
+   "R": 0.001301294007127511
+  },
+  {
+   "pair": "kyoto/101-102-103",
+   "f_ab_mhz": 6.773,
+   "R": 0.006235907765261936
+  },
+  {
+   "pair": "kyoto/7-8-9",
+   "f_ab_mhz": 8.208,
+   "R": 0.003444559274985564
+  },
+  {
+   "pair": "kyoto/94-95-96",
+   "f_ab_mhz": 14.605,
+   "R": 0.0006229437340736051
+  },
+  {
+   "pair": "kyoto/25-26-27",
+   "f_ab_mhz": 15.031,
+   "R": 0.0006271199517503079
+  },
+  {
+   "pair": "kyoto/38-39-40",
+   "f_ab_mhz": -17.429,
+   "R": 0.0007304544799523057
+  },
+  {
+   "pair": "brisbane/1-2-3",
+   "f_ab_mhz": -60.415,
+   "R": 0.0004091013203091028
+  },
+  {
+   "pair": "brisbane/7-8-9",
+   "f_ab_mhz": -19.718,
+   "R": 0.001516545768019144
+  },
+  {
+   "pair": "brisbane/44-45-46",
+   "f_ab_mhz": 96.031,
+   "R": 0.000579711423835771
+  },
+  {
+   "pair": "brisbane/67-68-69",
+   "f_ab_mhz": -3.739,
+   "R": 0.00557840145904836
+  },
+  {
+   "pair": "brisbane/79-80-81",
+   "f_ab_mhz": -67.288,
+   "R": 0.00021823541246823838
+  },
+  {
+   "pair": "brisbane/83-84-85",
+   "f_ab_mhz": -314.091,
+   "R": 0.0003849872865405185
+  },
+  {
+   "pair": "brisbane/106-107-108",
+   "f_ab_mhz": -178.039,
+   "R": 0.00029401256847781145
+  },
+  {
+   "pair": "brisbane/113-114-115",
+   "f_ab_mhz": 3.985,
+   "R": 0.008992846106250769
+  },
+  {
+   "pair": "brisbane/122-123-124",
+   "f_ab_mhz": -11.591,
+   "R": 0.0021646832793232097
+  },
+  {
+   "pair": "sherbrooke/28-29-30",
+   "f_ab_mhz": 51.085,
+   "R": 0.0010325720520997597
+  },
+  {
+   "pair": "sherbrooke/37-38-39",
+   "f_ab_mhz": 19.625,
+   "R": 0.0006536657233781524
+  },
+  {
+   "pair": "sherbrooke/43-44-45",
+   "f_ab_mhz": -7.706,
+   "R": 0.006131838267591529
+  },
+  {
+   "pair": "sherbrooke/47-48-49",
+   "f_ab_mhz": -15.683,
+   "R": 0.0013616333553423871
+  },
+  {
+   "pair": "sherbrooke/80-81-82",
+   "f_ab_mhz": 227.686,
+   "R": 0.000884804857730488
+  },
+  {
+   "pair": "sherbrooke/102-103-104",
+   "f_ab_mhz": 2.793,
+   "R": 0.014276772063478532
+  },
+  {
+   "pair": "sherbrooke/117-118-119",
+   "f_ab_mhz": 0.429,
+   "R": 0.03451731932863708
+  },
+  {
+   "pair": "kyiv/11-12-13",
+   "f_ab_mhz": -1.846,
+   "R": 0.009613788620189759
+  },
+  {
+   "pair": "kyiv/24-25-26",
+   "f_ab_mhz": -2.632,
+   "R": 0.019362168051712137
+  },
+  {
+   "pair": "kyiv/31-32-36",
+   "f_ab_mhz": 4.991,
+   "R": 0.003839420761175642
+  },
+  {
+   "pair": "kyiv/92-102-101",
+   "f_ab_mhz": 5.2,
+   "R": 0.004352403795832364
+  },
+  {
+   "pair": "kyiv/9-8-16",
+   "f_ab_mhz": 5.772,
+   "R": 0.0007989990026548364
+  },
+  {
+   "pair": "kyiv/38-39-40",
+   "f_ab_mhz": -5.812,
+   "R": 0.0022585560311726466
+  },
+  {
+   "pair": "kyiv/77-78-79",
+   "f_ab_mhz": 5.942,
+   "R": 0.004768076268984984
+  },
+  {
+   "pair": "kyiv/54-64-63",
+   "f_ab_mhz": -6.144,
+   "R": 0.007584443728562891
+  },
+  {
+   "pair": "kyiv/123-124-125",
+   "f_ab_mhz": -6.535,
+   "R": 0.00735321484107548
+  },
+  {
+   "pair": "kyiv/119-120-121",
+   "f_ab_mhz": -9.604,
+   "R": 0.005186589042108138
+  }
+ ]
+}
